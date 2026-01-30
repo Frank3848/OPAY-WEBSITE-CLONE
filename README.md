@@ -59,4 +59,4 @@ Contributions to this project are not accepted, as it is intended for personal l
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE.md). Feel free to use the code as a reference for your own educational projects. However, please be aware that this is a clone project and not an official representation of OPay.
+This project is licensed under the [MIT License](LICENSE.md). Feel free to use the code as a reference for your own educational projects. However, please be aware that this is a clone project and not an official representation of OPay app.
